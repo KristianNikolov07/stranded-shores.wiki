@@ -22,3 +22,12 @@ Click `Set Path` to auto-fill `Item Path`
 
 Save the resource
 
+## Adding the structure to the world generator
+
+Open the `Scenes/Worlds/Main`
+
+Select the `WorldGen` node for the scene tree
+
+In the inspector add a new `SpawnChance` object to the `Structures` array
+
+Fill in the `Scene` and the `Chance`(0 to 100) in has to spawn
