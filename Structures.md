@@ -9,3 +9,16 @@ Add a `Sprite2D` and a `CollisionShape2D`
 When done, save the scene in `Scenes/Strcutures` and if you made customs scripts for it, put them in `Scripts/Structures`
 
 > It's recommended to use an existing `Structure` as a base. You can find them in `Scenes/Structures`.
+
+## Creating an `Item` for the `Structure`
+
+Navigate to `Resources/Items/StructureItems/`
+
+Right-click -> `New Resource` -> select `StructureItem`
+
+Fill in the fields, making sure to assign `Structure Scene` to the scene you just created
+
+Click `Set Path` to auto-fill `Item Path`
+
+Save the resource
+
