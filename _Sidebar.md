@@ -1,6 +1,5 @@
 - [Home](Home)
 - [Getting Started](Getting-Started)
-- [Project Structure](Project-Structure)
 - [Items](Items)
 - [Tools](Tools)
 - [Structures](Structures)
