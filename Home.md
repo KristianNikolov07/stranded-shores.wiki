@@ -8,6 +8,7 @@ If this is your first time modding Stranded Shores, head to the [Getting Started
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Project Structure](Project-Structure)
 - [Items](Items)
 - [Tools](Tools)
 - [Structures](Structures)

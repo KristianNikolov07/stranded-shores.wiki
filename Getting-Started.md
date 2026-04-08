@@ -16,7 +16,7 @@ After that open Godot, click on Import and select the `project.godot` file insid
 ![ProjectFile](https://github.com/KristianNikolov07/stranded-shores/blob/main/.github/images/BuildInstructions/ProjectFile.png)
 
 ## The project structure
-Before modding you need to be familiar which the project's structure
+Before modding you need to be familiar with the project's structure
 
 ```
 stranded-shores/
@@ -29,10 +29,10 @@ stranded-shores/
 
 When adding or changing content, place files in the appropriate folder, for example:
 
-New item resources go into Resources/Items/
-New recipe resources go into Resources/Recipes/
-New textures go into Assets/Textures
-New scenes go into Scenes/
+New item resources go into `Resources/Items/`
+New recipe resources go into `Resources/Recipes/`
+New textures go into `Assets/Textures`
+New scenes go into `Scenes/`
 
 ## Exporting the mod
 
